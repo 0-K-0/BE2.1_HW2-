@@ -28,7 +28,7 @@ const start = async () => {
   try {
     await mongoose.connect(process.env.dbURL);
     console.log("Connection Established successfully");
-    await HotelModel.deleteMany(newHotel);
+    await HotelModel.deleteMany({});
     console.log("Previous data cleared successfully");
     await HotelModel.insertMany(newHotel);
     console.log("data seeded Successfully into the database :)");
