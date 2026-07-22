@@ -2,7 +2,7 @@ const mongoose = require("mongoose");
 const HotelSchema = new mongoose.Schema(
   {
     name: { type: String, required: true },
-    category: { type: String, required: true ,enum:['Budget', 'Mid-Range', 'Luxury', 'Boutique', 'Resort' , 'Other'},
+    category: { type: String, required: true ,enum:['Budget', 'Mid-Range', 'Luxury', 'Boutique', 'Resort' , 'Other']},
     location: { type: String, required: true },
     rating: { type: Number, min: 0, max: 5,default:0},
     reviews: [{ type: String }],
